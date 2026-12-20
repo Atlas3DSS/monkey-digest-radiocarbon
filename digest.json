@@ -1,0 +1,74 @@
+{
+  "schema_version": "monkey-digest-radiocarbon/v1",
+  "repository": "Atlas3DSS/monkey-digest-radiocarbon",
+  "created_utc": "2026-12-20",
+  "certifies_zero_unknowns": false,
+  "author_not_auditor": true,
+  "no_claude_axiom0_block": true,
+  "summary_counts": {
+    "layers": 6,
+    "pvft_gates_total": 4,
+    "pvft_gates_passed_run01": 3,
+    "pvft_gates_failed_run01": 1,
+    "intcal20_knots": 9501,
+    "intcal20_max_cal_bp": 55000
+  },
+  "upstream_pvft_pins": {
+    "repository": "Atlas3DSS/radiocarbon-calibration-pvft",
+    "intcal20_path": "evidence/intcal20.14c",
+    "intcal20_sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e",
+    "prereg_01_path": "evidence/PREREG_RADIOCARBON_CALIBRATION_PVFT_01.json",
+    "prereg_01_sha256": "1bed83c5a4f811e8ac390bde109d9759988eb39cfe1e1647ec8818a74645f3c1",
+    "results_01_path": "evidence/pvft_radiocarbon_calibration_01_results.json",
+    "results_01_sha256": "ed04e35c041f6a90d6f25d9057c046d478bb64ac15eb849c5295e8f886840417",
+    "posthoc_diag_path": "evidence/posthoc_intcal20_slope_sensitivity.json",
+    "posthoc_diag_sha256": "c4349f5402d6475bdff405d9c946711689b948800b18091e93d6fdfc39c2ae7b"
+  },
+  "layers": [
+    {
+      "id": "L0",
+      "title": "60-Second Answer (Is Carbon Dating Actually Accurate?)",
+      "path": "layers/L0_elevator.md",
+      "sha256": "a3af07aa5e564a373c811c3588a51f5bbac8cbb3c53734d89c21f03d73747457"
+    },
+    {
+      "id": "L1",
+      "title": "The Full Process Step-by-Step",
+      "path": "layers/L1_full_process.md",
+      "sha256": "53c39fa3c2203dea992fc523779f8e2b6bdbd1fbdca6053828f15e6013ccfe62"
+    },
+    {
+      "id": "L2",
+      "title": "Where Carbon Dating Accuracy Actually Breaks",
+      "path": "layers/L2_failure_modes.md",
+      "sha256": "db61d5aeb86e6301552f591d748088f77b6a1346e612348cc78748db94041859"
+    },
+    {
+      "id": "L3",
+      "title": "How Archaeologists Catch Bad Dates and Break Plateaus",
+      "path": "layers/L3_verification_tiebreakers.md",
+      "sha256": "8a3830be49436482cdca9d63b92aaa13cdf085b804b71b5c446c6afa2c2d76eb"
+    },
+    {
+      "id": "L4",
+      "title": "Quantitative PVFT Table & SHA-256 Pins",
+      "path": "layers/L4_pvft_results.md",
+      "sha256": "52dc430b4cd2446ca81b0e5ed60bb5afa39c4d97b063c07f6b8410d0717ea6fc"
+    },
+    {
+      "id": "L5",
+      "title": "Primary Proofs, Citations & What We Cannot Say",
+      "path": "layers/L5_primary_proofs.md",
+      "sha256": "50314ce2c5d705e64cd7e07123c0bbb8610b90c2c3126a6abccdac57cfdf7877"
+    }
+  ],
+  "documents": [
+    {
+      "id": "ACK",
+      "title": "Acknowledgements & Primary Sources",
+      "path": "ACKNOWLEDGEMENTS.md",
+      "sha256": "00cf23fc08c74a5394d9ecb9881eb1c962634fc29d6de3f7233233fe4d12369a"
+    }
+  ],
+  "sealed_holdouts_exposed": 0
+}

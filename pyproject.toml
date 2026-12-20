@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monkey-digest-radiocarbon"
+version = "1.0.0"
+description = "Six-layer verifiable digest on radiocarbon dating and IntCal20."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "William Tatum / Atlas 3D" }]
+dependencies = []
+
+[project.scripts]
+verify-digest = "verify_digest:main"
+
+[tool.setuptools]
+py-modules = ["verify_digest"]
